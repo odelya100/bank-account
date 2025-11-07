@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Account System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>Bank Account System</h1>
+
+<div class="container">
+    <label>ID (9 digits):</label>
+    <input type="text" id="id" maxlength="9" />
+
+    <label>Initial Balance:</label>
+    <input type="number" id="balance" />
+
+    <button onclick="createAccount()">Create Account</button>
+
+    <hr />
+
+    <label>Amount:</label>
+    <input type="number" id="amount" />
+
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
